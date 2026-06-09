@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Inteligente de Monitoramento Espacial</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1><h1>Sistema Inteligente de Monitoramento Espacial</h1></h1>
+
+    <div class="painel">  
+        
+
+        <div class="card">
+           <h2>Temperatura</h2>
+           <p id="temperatura">-- °C</p>    
+        </div>
+
+        <div class="card">
+          <h2>Energia</h2>
+            <div class="barra-energia">
+             <div id="energiaBarra"></div>
+            </div>
+           <p id="energia">-- %</p>
+        </div>
+
+
+        <div class="card">
+            <h2>Comunicação</h2>
+            <p id="comunicacao">--</p>
+        </div>
+
+        <div class="card">
+            <h2>Alertas</h2>
+            <p id="alerta">Nenhum alerta</p>
+        </div>
+
+        <div class="card">
+            <h2>IA de Risco</h2>
+            <p id="risco">--</p>
+        </div>
+
+        <div class="card">
+            <h2>Modo Sustentável</h2>
+            <p id="sustentavel">ATIVO</p>
+        </div>
+        
+        <div class="card">
+            <h2>Status da Missão</h2>
+            <p id="statusMissao">--</p>
+        </div>
+
+
+        <div class="card historico-card">
+            <h2> Histórico de Eventos</h2>
+            <ul id="historico"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Painéis Solares</h2>
+            <p id="solar">--</p>
+        </div>
+
+       <div class="botoes">
+          <button onclick="atualizarDados()">Atualizar Dados</button>
+          <button onclick="modoEmergencia()">Modo Emergência</button>
+       </div>
+
+
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
